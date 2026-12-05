@@ -4,11 +4,11 @@ University Legacy System Audit Noted
   * UniversityLegacySystem.java
         - single-file
         - console-based for all transactions
-        * RegularUndergrad
-        * GraduateStudent
-        * InternationalExchangeStudent
-        * TeachingAssistant
-        * ExternalAuditor
+        * `RegularUndergrad`
+        * `GraduateStudent`
+        * `InternationalExchangeStudent`
+        * `TeachingAssistant`
+        * `ExternalAuditor`
 
 2. Architechtural Problems
    A. Bloated (Fat) Interface

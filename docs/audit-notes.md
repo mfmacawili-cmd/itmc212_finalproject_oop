@@ -29,7 +29,7 @@ University Legacy System Audit Noted
   E. Monolithic File Structure
       - All interfaces, domain models, and console controller logic reside in a single file rather than separated packages/files.
 
-  3. 3. Refactoring Plan (OOP Targets)
+3. Refactoring Plan (OOP Targets)
 - Modularization: Split into clean packages/files using standard JDK only while keeping console menu behavior intact.
 - Interface Segregation & Inheritance: Replace the monolithic interface with focused contracts and a clean inheritance hierarchy (`abstract` base/student classes + concrete entities).
 - Encapsulation & Constructor Chaining: Restrict fields to `private`/`protected`, initialize via `super(...)`, and validate updates through methods/setters.

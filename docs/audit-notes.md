@@ -3,12 +3,12 @@ University Legacy System Audit Noted
 1. Summarry of the Current System
   * UniversityLegacySystem.java
         - single-file
-        - console-based for all transactions
-        * `RegularUndergrad`
-        * `GraduateStudent`
-        * `InternationalExchangeStudent`
-        * `TeachingAssistant`
-        * `ExternalAuditor`
+        - console-based for all transactions:
+        *`RegularUndergrad`
+        *`GraduateStudent`
+        *`InternationalExchangeStudent`
+        *`TeachingAssistant`
+        *`ExternalAuditor`
 
 2. Architechtural Problems
    A. Bloated (Fat) Interface

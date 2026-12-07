@@ -11,7 +11,7 @@ University Legacy System Audit Noted
         *`ExternalAuditor`
 
 2. Architechtural Problems
-   A. Bloated (Fat) Interface
+ A. Bloated (Fat) Interface
       - `UniversityEntityOperations` bundles all operations into one interface.
       - `applyScholarshipOrGrant(double)` has inconsistent meaning across classes (percentage discount in some cases, flat PHP amount in others, stipend adjustment for TAs).
       - `TeachingAssistant` conflates tuition owed with monthly stipend in a single balance calculation.
